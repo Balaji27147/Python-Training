@@ -1,7 +1,7 @@
 a = input("Enter password: ")
-b = False
+b = True
 c = False
-special = False
+special =True
 for i in a:
     if i.isalpha():
         b = True
