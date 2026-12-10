@@ -1,22 +1,26 @@
-# Python Training
+# Python Training & Problem Solving
 
-A structured collection of Python practice programs completed as part of my Python training learning journey. The repository is organized day by day, covering Python fundamentals, decision-making, loops, number-based problem solving, functions, strings, lists, tuples, matrices, sets, and dictionaries.
+A structured collection of Python programs, daily exercises, assignments, and practice tests completed during my Python learning journey.
 
-The goal of this repository is to strengthen programming fundamentals through small, practical exercises and build confidence in solving algorithmic and real-world problems.
+This repository documents my progress from Python fundamentals to data structures and algorithmic problem-solving. Each topic is supported by hands-on programs that help strengthen programming logic, understand core concepts, and improve problem-solving skills.
+
+---
 
 ## Learning Roadmap
 
-| Day | Topic | What I Practiced |
+| Day | Topic | Concepts and Practice |
 |---|---|---|
-| Day 1 | Python Basics | Input and output, variables, arithmetic operators, area calculations, simple and compound interest, salary calculations, student marks and grades, and extracting digits |
-| Day 2 | Conditional Statements | `if`, `elif`, `else`, nested conditions, comparison and logical operators, ternary expressions, `match-case`, eligibility checks, and decision-based programs |
-| Day 3 | Looping Statements | `while` and `for` loops, counting, number sequences, multiplication tables, factorials, Fibonacci series, reversing numbers, digit operations, and palindrome checks |
-| Day 4 | Number Crunching | Armstrong, Strong, Neon, Automorphic, Disarium, Duck, Spy, Harshad, Perfect, Deficient, and Amicable numbers; GCD, digit frequency, string character frequency, and two-pointer palindrome logic |
-| Day 5 | Python Functions | Function definition and calls, return values, number-checking functions, recursion, nested loops, and star/number pattern programs |
-| Day 6 | Python Strings and Lists | String traversal, indexing, slicing, built-in string methods, reversing strings, list operations, list comprehensions, sorting, and a menu-driven student list management exercise |
-| Day 7 | Python Lists and Tuples | List operations (sum, average, index values, rotation, moving zeros, list difference, unique elements, pair sum) and tuple operations (tuple basics, similar elements, union and intersection) |
-| Day 8 | Problem Solving with Lists | Matrix problems (transpose, spiral traversal, binary matrix, set matrix to zero), 3-sum and 4-sum, product of elements except self, and sorting problems (`sort colors`, sorting numbers) |
-| Day 9 | Python Sets and Dictionaries | Frequency counting, first non-repeating character, transaction pair matching, mutual friends and suggestions, role-based library access, stock ordering, recipe checks, workshop attendance, and a menu-driven college management system |
+| 01 | Python Basics | Variables, input/output, arithmetic operators, area calculations, simple and compound interest, salary calculations, student grades, and digit extraction |
+| 02 | Conditional Statements | `if`, `elif`, `else`, nested conditions, logical and comparison operators, ternary expressions, `match-case`, eligibility checks, and billing programs |
+| 03 | Looping Statements | `for` and `while` loops, counting, number sequences, multiplication tables, factorial, Fibonacci series, reversing numbers, digit operations, and palindrome checks |
+| 04 | Number Crunching | Armstrong, Strong, Neon, Automorphic, Disarium, Duck, Spy, Harshad, Perfect, Deficient, and Amicable numbers; GCD and frequency problems |
+| 05 | Python Functions | Function definition and calls, return values, number-checking functions, recursion practice, nested loops, and star/number patterns |
+| 06 | Python Strings and Lists | String indexing, slicing, traversal, string methods, reversing strings, list operations, list comprehensions, and student-list exercises |
+| 07 | Python Lists and Tuples | List aggregation, average, indexing, rotation, moving zeros, list difference, unique elements, pair-sum problems, and tuple operations |
+| 08 | List-Based Problem Solving | Matrix transpose, spiral traversal, binary matrix, set matrix to zero, 3-sum, 4-sum, product except self, and sorting problems |
+| 09 | Python Sets and Dictionaries | Frequency counting, non-repeating characters, anagram grouping, transaction matching, friend suggestions, inventory, attendance analysis, and management-system exercises |
+
+---
 
 ## Repository Structure
 
@@ -24,65 +28,56 @@ The goal of this repository is to strengthen programming fundamentals through sm
 Python-Training/
 │
 ├── DAY 1 PYTHON BASIC/
-│   ├── Area and interest calculation programs
-│   ├── Employee salary and student grade programs
-│   └── Operators and number slicing
-│
 ├── DAY 2 PYTHON CONDITION STATEMENTS/
-│   ├── Conditional and nested conditional programs
-│   ├── Ternary operator and match-case examples
-│   └── Eligibility, billing, and validation exercises
-│
 ├── DAY 3 PYTHON LOOPING STATEMENTS/
-│   ├── Counting and number sequence programs
-│   ├── Factorial and Fibonacci exercises
-│   └── Digit manipulation and number checks
-│
 ├── DAY 4 PYTHON NUMBER CRUNCHING/
-│   ├── Special number checking programs
-│   ├── GCD and amicable number exercises
-│   └── Digit and character frequency programs
-│
 ├── DAY 5 PYTHON FUNCTIONS/
-│   ├── Function-based number checks
-│   ├── Recursion examples
-│   └── Star and number pattern programs
-│
 ├── DAY 6 PYTHON STRINGS AND LISTS/
-│   ├── String operations and methods
-│   ├── List operations and comprehensions
-│   └── Student list management exercise
-│
 ├── DAY 7 PYTHON LIST AND TUPLES/
-│   ├── List aggregation, rotation, and pair-sum exercises
-│   ├── Tuple basics and common-element extraction
-│   └── Union and intersection of multiple tuples
-│
 ├── DAY 8 PROBLEM SOLVING LIST/
-│   ├── Matrix traversal and transformation exercises
-│   ├── 3-sum, 4-sum, and array product problems
-│   └── Sorting and partitioning exercises
-│
 ├── DAY 9 PYTHON SET AND DICTIONARY/
-│   ├── Set-based analysis and matching problems
-│   ├── Dictionary-based frequency and tracking programs
-│   └── Menu-driven college management system
 │
 ├── Assignment/
-│   └── Daily practice assignments (Day 1 through Day 8)
+│   ├── Day 1/
+│   ├── Day 2/
+│   ├── Day 3/
+│   ├── Day 4/
+│   ├── Day 5/
+│   ├── DAY 6/
+│   ├── DAY 7/
+│   └── DAY 8/
 │
-└── TEST/
-    └── Practice test exercises (case changer, password checker, pattern)
+├── TEST/
+│
+└── README.md
 ```
 
-Each Python file is an individual exercise and can generally be executed independently.
+### What is included?
 
-## Technologies Used
+- **Daily practice:** Individual Python programs organized by learning topic.
+- **Assignments:** Additional exercises organized by training day.
+- **Problem-solving practice:** Number problems, list operations, matrix problems, and logic-building exercises.
+- **Practice tests:** Additional exercises such as case conversion and password checking.
 
-- **Language:** Python
-- **Concepts:** Procedural programming, control flow, iteration, functions, recursion, strings, lists, tuples, 2D matrices, sets, and dictionaries
-- **Libraries:** Python standard library (including `math` in selected exercises)
-- **Tools:** Any Python-compatible editor or terminal
+---
+
+## Technologies and Concepts
+
+| Category | Details |
+|---|---|
+| Programming Language | Python |
+| Core Fundamentals | Variables, data types, operators, input/output |
+| Control Flow | Conditional statements and loops |
+| Programming Techniques | Functions, recursion, nested loops |
+| Data Structures | Strings, lists, tuples, sets, dictionaries |
+| Problem Solving | Number logic, searching, sorting, frequency counting, matrices |
+| Tools | Python interpreter and a code editor or terminal |
+
+**Python version:** Python 3.10 or later is recommended. Some exercises use `match-case`, introduced in Python 3.10.
+
+No third-party packages are generally required for the included exercises; individual programs may use Python standard-library modules.
+
+---
 
 ## Getting Started
 
@@ -92,49 +87,60 @@ Each Python file is an individual exercise and can generally be executed indepen
 git clone https://github.com/Balaji27147/Python-Training.git
 ```
 
-### 2. Open the project directory
+### 2. Navigate to the project directory
 
 ```bash
 cd Python-Training
 ```
 
-### 3. Check your Python version
+### 3. Check your Python installation
 
 ```bash
 python --version
 ```
 
-Python **3.10 or later** is recommended because some exercises use the `match-case` statement.
-
-### 4. Run a program
-
-Move into the relevant day's folder and run the Python file:
+If your system uses `python3`, run:
 
 ```bash
+python3 --version
+```
+
+### 4. Run a Python program
+
+Navigate to the relevant topic folder and execute a program.
+
+Example:
+
+```bash
+cd "DAY 2 PYTHON CONDITION STATEMENTS"
 python "odd or even.py"
 ```
 
-On some systems, use `python3` instead:
+On systems that use `python3`:
 
 ```bash
 python3 "odd or even.py"
 ```
 
-Most exercises accept input through the terminal, so follow the prompts displayed by each program.
+Most programs are independent exercises. Run them individually and provide input in the terminal when prompted.
 
-## Skills Developed
+---
 
-- Understanding Python syntax and core programming concepts
-- Writing conditional logic and control-flow statements
-- Solving problems using loops and iteration
-- Performing mathematical and digit-based operations
-- Creating reusable functions and understanding recursion
-- Manipulating strings, lists, tuples, sets, and dictionaries
-- Solving 2D matrix and array-based problems
-- Applying built-in methods and list comprehensions
-- Developing logical thinking through hands-on exercises
+## Learning Objectives
 
-## Progress
+Through these exercises, I aim to:
+
+- Build a strong foundation in Python programming.
+- Improve logical thinking and problem-solving ability.
+- Understand conditional statements, loops, and functions.
+- Work confidently with Python's built-in data structures.
+- Practice mathematical and number-based programming problems.
+- Develop solutions for list, tuple, set, dictionary, and matrix problems.
+- Gain consistent hands-on coding experience.
+
+---
+
+## Progress Tracker
 
 - [x] Day 1 — Python Basics
 - [x] Day 2 — Conditional Statements
@@ -145,20 +151,30 @@ Most exercises accept input through the terminal, so follow the prompts displaye
 - [x] Day 7 — Python Lists and Tuples
 - [x] Day 8 — Problem Solving with Lists
 - [x] Day 9 — Python Sets and Dictionaries
-
-## Notes
-
-- These programs are practice exercises created while learning. They are not presented as production-ready applications.
-- Input formats and expected values may vary from one exercise to another.
-- Some exercises are exploratory implementations and may need additional validation or refinement for edge cases.
-- The repository will be updated as I continue learning and practicing Python.
-
-## Author
-
-**BALAJI B**
-
-Computer Science and Engineering Student
+- [x] Daily Assignments — Day 1 to Day 8
+- [x] Additional Practice Tests
 
 ---
 
-⭐ If you find this repository useful for learning Python fundamentals, feel free to explore the exercises.
+## Repository Notes
+
+- This repository is a learning and practice collection, not a production-ready software application.
+- Each Python file focuses on an individual concept or programming exercise.
+- Input requirements and expected outputs differ between programs.
+- Some solutions may be revised as I learn better approaches and improve my understanding.
+- The repository will continue to evolve with new exercises and learning progress.
+
+---
+
+## Author
+
+**BALAJI B**  
+Computer Science and Engineering Student
+
+GitHub: [@Balaji27147](https://github.com/Balaji27147)
+
+---
+
+If you find these exercises useful, feel free to explore the repository and follow along with the learning roadmap.
+
+**Learn. Practice. Solve. Improve.**
