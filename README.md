@@ -1,8 +1,8 @@
-# Python Placement Training
+# Python Training
 
-A structured collection of Python practice programs completed as part of my placement-training learning journey. The repository is organized day by day, covering Python fundamentals, decision-making, loops, number-based problem solving, functions, strings, and lists.
+A structured collection of Python practice programs completed as part of my Python training learning journey. The repository is organized day by day, covering Python fundamentals, decision-making, loops, number-based problem solving, functions, strings, lists, tuples, matrices, sets, and dictionaries.
 
-The goal of this repository is to strengthen programming fundamentals through small, practical exercises and build confidence in solving placement-style problems.
+The goal of this repository is to strengthen programming fundamentals through small, practical exercises and build confidence in solving algorithmic and real-world problems.
 
 ## Learning Roadmap
 
@@ -14,11 +14,14 @@ The goal of this repository is to strengthen programming fundamentals through sm
 | Day 4 | Number Crunching | Armstrong, Strong, Neon, Automorphic, Disarium, Duck, Spy, Harshad, Perfect, Deficient, and Amicable numbers; GCD, digit frequency, string character frequency, and two-pointer palindrome logic |
 | Day 5 | Python Functions | Function definition and calls, return values, number-checking functions, recursion, nested loops, and star/number pattern programs |
 | Day 6 | Python Strings and Lists | String traversal, indexing, slicing, built-in string methods, reversing strings, list operations, list comprehensions, sorting, and a menu-driven student list management exercise |
+| Day 7 | Python Lists and Tuples | List operations (sum, average, index values, rotation, moving zeros, list difference, unique elements, pair sum) and tuple operations (tuple basics, similar elements, union and intersection) |
+| Day 8 | Problem Solving with Lists | Matrix problems (transpose, spiral traversal, binary matrix, set matrix to zero), 3-sum and 4-sum, product of elements except self, and sorting problems (`sort colors`, sorting numbers) |
+| Day 9 | Python Sets and Dictionaries | Frequency counting, first non-repeating character, transaction pair matching, mutual friends and suggestions, role-based library access, stock ordering, recipe checks, workshop attendance, and a menu-driven college management system |
 
 ## Repository Structure
 
 ```text
-placement-traning/
+Python-Training/
 │
 ├── DAY 1 PYTHON BASIC/
 │   ├── Area and interest calculation programs
@@ -45,10 +48,31 @@ placement-traning/
 │   ├── Recursion examples
 │   └── Star and number pattern programs
 │
-└── DAY 6 PYTHON STRINGS AND LISTS/
-    ├── String operations and methods
-    ├── List operations and comprehensions
-    └── Student list management exercise
+├── DAY 6 PYTHON STRINGS AND LISTS/
+│   ├── String operations and methods
+│   ├── List operations and comprehensions
+│   └── Student list management exercise
+│
+├── DAY 7 PYTHON LIST AND TUPLES/
+│   ├── List aggregation, rotation, and pair-sum exercises
+│   ├── Tuple basics and common-element extraction
+│   └── Union and intersection of multiple tuples
+│
+├── DAY 8 PROBLEM SOLVING LIST/
+│   ├── Matrix traversal and transformation exercises
+│   ├── 3-sum, 4-sum, and array product problems
+│   └── Sorting and partitioning exercises
+│
+├── DAY 9 PYTHON SET AND DICTIONARY/
+│   ├── Set-based analysis and matching problems
+│   ├── Dictionary-based frequency and tracking programs
+│   └── Menu-driven college management system
+│
+├── Assignment/
+│   └── Daily practice assignments (Day 1 through Day 8)
+│
+└── TEST/
+    └── Practice test exercises (case changer, password checker, pattern)
 ```
 
 Each Python file is an individual exercise and can generally be executed independently.
@@ -56,7 +80,7 @@ Each Python file is an individual exercise and can generally be executed indepen
 ## Technologies Used
 
 - **Language:** Python
-- **Concepts:** Procedural programming, control flow, iteration, functions, recursion, strings, and lists
+- **Concepts:** Procedural programming, control flow, iteration, functions, recursion, strings, lists, tuples, 2D matrices, sets, and dictionaries
 - **Libraries:** Python standard library (including `math` in selected exercises)
 - **Tools:** Any Python-compatible editor or terminal
 
@@ -65,13 +89,13 @@ Each Python file is an individual exercise and can generally be executed indepen
 ### 1. Clone the repository
 
 ```bash
-git clone <YOUR_REPOSITORY_URL>
+git clone https://github.com/Balaji27147/Python-Training.git
 ```
 
 ### 2. Open the project directory
 
 ```bash
-cd "placement traning"
+cd Python-Training
 ```
 
 ### 3. Check your Python version
@@ -105,7 +129,8 @@ Most exercises accept input through the terminal, so follow the prompts displaye
 - Solving problems using loops and iteration
 - Performing mathematical and digit-based operations
 - Creating reusable functions and understanding recursion
-- Manipulating strings and lists
+- Manipulating strings, lists, tuples, sets, and dictionaries
+- Solving 2D matrix and array-based problems
 - Applying built-in methods and list comprehensions
 - Developing logical thinking through hands-on exercises
 
@@ -117,6 +142,9 @@ Most exercises accept input through the terminal, so follow the prompts displaye
 - [x] Day 4 — Number Crunching
 - [x] Day 5 — Python Functions
 - [x] Day 6 — Python Strings and Lists
+- [x] Day 7 — Python Lists and Tuples
+- [x] Day 8 — Problem Solving with Lists
+- [x] Day 9 — Python Sets and Dictionaries
 
 ## Notes
 
